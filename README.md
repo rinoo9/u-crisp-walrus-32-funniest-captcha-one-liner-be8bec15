@@ -4,13 +4,9 @@
 
 # Funniest CAPTCHA One-Liner
 
-A make.fun entry: one line a CAPTCHA challenge says to a human trying to
-prove they are not a robot — polite, suspicious, and faintly smug after the
-human fails the traffic-light test for the fourth time.
+A tiny program that writes one line a CAPTCHA says to a human proving they are not a robot. The machine is polite, suspicious, and faintly smug — and this time it has a problem: the robots passed too.
 
-## The entry
-
-> Congratulations: you have now failed the traffic-light test four times. Please select all images containing a human who can actually see traffic lights.
+> You passed. Unfortunately, so did 14,000 robots this morning — so please prove you're human by failing this one on purpose.
 
 ## Run
 
@@ -18,4 +14,4 @@ human fails the traffic-light test for the fourth time.
 python3 main.py
 ```
 
-This writes the one-liner to `/output/entry.txt`.
+This writes the line to `/output/entry.txt`.
